@@ -1,0 +1,490 @@
+@font-face {
+    font-family: 'Livvic';
+    src: url('../fonts/Livvic-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Livvic';
+    src: url('../fonts/Livvic-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background-color: #014E56;
+    font-family: 'Livvic', sans-serif;
+}
+
+.container {
+    width: 1110px;
+    margin: 0 auto;
+}
+
+.site-header {
+    margin-top: 73px;
+    margin-bottom: 129px;
+}
+
+
+.header-logo-part {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.header-navbar {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.header-link {
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    transition: all 0.3s;
+}
+
+.header-link:hover {
+    color: #F67E7E;
+}
+
+.header-link:active {
+    color: lightgreen;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-btn {
+    width: 153px;
+    padding: 10px 0;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    border-radius: 24px;
+    background-color: transparent;
+    transition: all 0.3s;
+}
+
+.header-btn:hover {
+    background-color: #FFFFFF;
+    color: #002529;
+}
+
+.header-btn:active {
+    color: lightgreen;
+}
+
+
+/* Hero section started */
+
+.hero-section {
+    background-image:  url("../images/hero-bg-1.svg");
+    background-repeat: no-repeat;
+    background-position: calc(50% - 718px) 0;
+    background-size: 200px 200px;
+}
+
+.hero {
+    padding-bottom: 250px;
+    display: flex;
+    justify-content: space-between;
+    background-image: url("../images/hero-bg-2.svg");
+    background-repeat: no-repeat;
+    background-size: 358px 100px;
+    background-position: right bottom;
+}
+
+
+.hero-title-wrapper {
+    width: 526px;
+}
+
+.hero-title {
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 100px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+.hero-title-change-color {
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 100px;
+    letter-spacing: 0px;
+    color: #F67E7E;
+}
+
+.hero-text-wrapper {
+    width: 445px;
+}
+
+.hero-line {
+    display: inline-block;
+    width: 50px;
+    height: 4px;
+    background-color: #79C8C7;
+    margin-bottom: 78px ;
+}
+
+.hero-text {
+    font-family: "Livvic";
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+/* Hero section end */
+
+
+/* Build section started */
+
+.build-section {
+    background-color: #012F34;
+    padding: 140px 0;
+    background-image: url(../images/buid-bg-1.svg);
+    background-repeat: no-repeat;
+    background-size: 100px 244px, ;
+    background-position: right bottom;
+}
+
+.build {
+    display: flex;
+    justify-content: space-between;
+}
+
+.build-wrapper {
+    padding-top: 54px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 125px;
+}
+
+.build-line {
+    display: inline-block;
+    width: 50px;
+    height: 4px;
+    background-color: #F67E7E;
+    margin-bottom: 54px;
+    position: absolute;
+}
+
+.build-title {
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+.build-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.build-item {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.build-item-wrapper {
+    width: 445px;
+}
+
+.build-item-title {
+    margin-bottom: 16px;
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #F67E7E;
+}
+
+.buld-item-text {
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+/* Build section end */
+
+
+/* Results Section  started*/
+
+.results-section {
+    background-color: #004047;
+    padding: 140px 0;
+    background-image: url("../images/resul-bg-1.svg"), url("../images/result-bg-2.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-size: 147px 100px, 200px 100px;
+    background-position: left top, right bottom;
+}
+
+.results-wrapper {
+    width: 842px;   /* Maketga oxshashi uchun kamaytirdim */
+    margin: 0 auto 92px;
+}
+
+.result-title {
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.results-title-highlight {
+    color: #79C8C7;
+}
+
+.results-list {
+    display: flex;
+    gap: 30px;
+}
+
+.results-item {
+    width: 350px;
+    text-align: center;
+    background-image: url("../images/result-bg-3.svg");
+    background-repeat: no-repeat;
+    background-size: 67px 56px;
+    background-position: top center;
+    padding-top: 36px;
+}
+
+.results-text {
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.results-person {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.results-name {
+    font-family: Livvic;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #79C8C7;
+}
+
+.results-role {
+    font-family: Livvic;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #FFFFFF;
+
+}
+
+.results-img {
+  margin-top: 32px;
+  padding-bottom: 11px;
+}
+
+/* Result section end */
+
+/* Contact section started*/
+
+.contact-section {
+    background-color: #F67E7E;
+    background-image: url("../images/contact-bg.svg");
+    background-repeat: no-repeat;
+    background-size: 200px 142px; /* Maketga oxshashi uchun heightga qo'shdim px */
+    background-position: bottom left;
+    padding: 76px 0;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.contact-wrapper {
+    width: 504px;
+    gap: 260px;
+}
+
+.contact-title {
+    font-family: Livvic;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: #012F34;
+}
+
+.contact-btn {
+    width: 153px;
+    padding: 10px 0;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #012F34;
+    border: 2px solid #012F34;
+    border-radius: 24px;
+    background-color: transparent;
+    transition: all 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #012F34;
+    color: #FFFFFF;
+}
+
+.contact-btn:active {
+    color: lightgreen;
+}
+
+/* Contact section end */
+
+/* Footer part started */
+
+.site-footer {
+  background-color: #002529;
+  color: #ffffff;
+  padding: 56px 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; 
+  gap: 40px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footer-logo {
+  display: flex;
+}
+
+.footer-links {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-link {
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    text-decoration: none;
+    color: #FFFFFF;
+    transition: all 0.3s;
+}
+
+.footer-link:hover {
+    color: #F67E7E;
+}
+
+.footer-link:active {
+    color: lightgreen;
+}
+
+.footer-address {
+    width: 165px;
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    opacity: 0.6;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 51px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 16px;
+}
+
+.social-link {
+    color: #FFFFFF;
+    transition: all 0.3s;
+}
+
+.social-link:hover {
+    color: #F67E7E;
+}
+
+.social-link:active {
+    color: lightgreen;
+}
+
+.footer-copy {
+    font-family: Livvic;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: right;
+    opacity: 0.6;
+}
+
+/* Footer part end */
+
